@@ -242,11 +242,14 @@ We welcome contributions! Please feel free to submit issues, feature requests, o
 If you use InfoSteer in your research, please cite our paper:
 
 ```bibtex
-@inproceedings{infosteer2025,
-  title={Steering Information Utility in Key-Value Memory for Language Model Post-Training},
-  author={[Authors]},
-  booktitle={Advances in Neural Information Processing Systems},
-  year={2025}
+@misc{deng2025infosteersteeringinformationutility,
+      title={InfoSteer: Steering Information Utility in Language Model Post-Training}, 
+      author={Chunyuan Deng and Ruidi Chang and Hanjie Chen},
+      year={2025},
+      eprint={2507.05158},
+      archivePrefix={arXiv},
+      primaryClass={cs.CL},
+      url={https://arxiv.org/abs/2507.05158}, 
 }
 ```
 
